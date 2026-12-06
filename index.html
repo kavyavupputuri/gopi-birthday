@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe3ee">
+  <title>For Gopi Naidu 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Home">♡ for bubuu</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <button class="nav-link active" data-page="home">Home</button>
+      <button class="nav-link" data-page="memories">Our memories</button>
+      <button class="nav-link" data-page="reasons">Why I love you</button>
+      <button class="nav-link" data-page="letter">A letter</button>
+      <button class="nav-link" data-page="surprise">Surprise!</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero-card">
+        <div class="eyebrow">A little website made with lots of love</div>
+        <div class="heart-big">♡</div>
+        <p class="script">Happy Birthday,</p>
+        <h1>Gopi Naidu</h1>
+        <p class="subtitle">To my favourite person, my bubuu 💗</p>
+        <p class="intro">Even if I'm not beside you today, I hope this little corner of the internet makes you feel how loved you are.</p>
+        <button class="primary" data-go="memories">Come inside, birthday boy <span>♡</span></button>
+        <div class="tiny-note">Made especially for you · with love, always</div>
+      </div>
+      <div class="scroll-hint">There are little surprises waiting for you ↓</div>
+    </section>
+
+    <section class="page" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">Little moments, big feelings</p>
+        <h2>Our little memory lane 📸</h2>
+        <p>A little collection of moments I want to keep forever. 💗</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="memory-photo">
+          <img src="photos/photo1.jpg" alt="Our memory 1">
+          <figcaption>Memory 1 ♡</figcaption>
+        </figure>
+        <figure class="memory-photo">
+          <img src="photos/photo2.jpg" alt="Our memory 2">
+          <figcaption>Memory 2 ♡</figcaption>
+        </figure>
+        <figure class="memory-photo">
+          <img src="photos/photo3.jpg" alt="Our memory 3">
+          <figcaption>Memory 3 ♡</figcaption>
+        </figure>
+        <figure class="memory-photo">
+          <img src="photos/photo4.jpg" alt="Our memory 4">
+          <figcaption>Memory 4 ♡</figcaption>
+        </figure>
+        <figure class="memory-photo">
+          <img src="photos/photo5.jpg" alt="Our memory 5">
+          <figcaption>Memory 5 ♡</figcaption>
+        </figure>
+        <figure class="memory-photo">
+          <img src="photos/photo6.jpg" alt="Our memory 6">
+          <figcaption>Memory 6 ♡</figcaption>
+        </figure>
+        <figure class="memory-photo">
+          <img src="photos/photo7.jpg" alt="Our memory 7">
+          <figcaption>Memory 7 ♡</figcaption>
+        </figure>
+        <figure class="memory-photo">
+          <img src="photos/photo8.jpg" alt="Our memory 8">
+          <figcaption>Memory 8 ♡</figcaption>
+        </figure>
+        <figure class="memory-photo">
+          <img src="photos/photo9.jpg" alt="Our memory 9">
+          <figcaption>Memory 9 ♡</figcaption>
+        </figure>
+        <figure class="memory-photo">
+          <img src="photos/photo10.jpg" alt="Our memory 10">
+          <figcaption>Memory 10 ♡</figcaption>
+        </figure>
+      </div>
+      <p class="tip">Our photos are already included in this website. You can replace them anytime by changing the images inside the <code>photos</code> folder.</p>
+      <div class="center"><button class="primary" data-go="reasons">Next little surprise →</button></div>
+    </section>
+
+    <section class="page" id="reasons">
+      <div class="section-heading">
+        <p class="eyebrow">A few things I adore about you</p>
+        <h2>Reasons I love my bubuu 💞</h2>
+        <p>Tap each heart to reveal a reason. You can edit these in <code>script.js</code>.</p>
+      </div>
+      <div class="reason-grid" id="reasonGrid"></div>
+      <div class="center"><button class="primary" data-go="letter">There's a letter for you →</button></div>
+    </section>
+
+    <section class="page" id="letter">
+      <div class="letter-wrap">
+        <div class="envelope">💌</div>
+        <p class="eyebrow">A little something from my heart</p>
+        <h2>Dear bubuu,</h2>
+        <div class="letter-text">
+          <p>Happy birthday, my Gopi Naidu. ❤️</p>
+          <p>I wish I could be right there beside you today, stealing your attention, making you smile and giving you the biggest birthday hug. Distance may keep us in different places, but it can never make you less special to me.</p>
+          <p>Thank you for being you, for the little things, the laughs, the memories and all the moments that mean more to me than I can explain. I hope this new year brings you happiness, success, good health and everything your heart is wishing for.</p>
+          <p>Until I can celebrate beside you, imagine this page as one very big hug from me.</p>
+          <p class="signoff">I love you, bubuu. Always yours. 💗</p>
+        </div>
+        <p class="tip">Make this letter yours: edit the message in the <code>letter</code> section of index.html.</p>
+        <div class="center"><button class="primary" data-go="surprise">One last surprise… →</button></div>
+      </div>
+    </section>
+
+    <section class="page" id="surprise">
+      <div class="surprise-card">
+        <p class="eyebrow">Wait… there's one more thing</p>
+        <h2>Your birthday wish 🎂</h2>
+        <div class="cake">🎂</div>
+        <p class="intro">Make a wish, bubuu. I hope this year is as wonderful as you make my world feel.</p>
+        <button class="primary" id="wishBtn">Tap to make a wish ✨</button>
+        <p class="wish-message" id="wishMessage" aria-live="polite"></p>
+        <div class="final-note">No matter how many kilometres are between us, you're always close to my heart. Happy birthday, Gopi. ♡</div>
+        <button class="text-button" data-go="home">Replay our little love story ↺</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with ♡ for Gopi Naidu · from your bubuu</footer>
+  <script src="script.js"></script>
+</body>
+</html>
